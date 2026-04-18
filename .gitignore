@@ -2,6 +2,7 @@
 __pycache__/
 *.py[codz]
 *$py.class
+.DS_Store
 
 # C extensions
 *.so
@@ -25,6 +26,31 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
+
+# =========================
+# Terraform
+# =========================
+.terraform/
+
+*.tfstate
+*.tfstate.*
+
+.terraform.lock.hcl
+
+*.tfvars
+*.tfvars.json
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Crash logs
+crash.log
+crash.*.log
+
+
 
 # PyInstaller
 #  Usually these files are written by a python script from a template
